@@ -41,7 +41,7 @@ floating_modifier $mod
 tiling_drag modifier titlebar
 
 # start a terminal
-set $term alacritty
+set $term kitty
 bindsym $mod+Return exec $term
 
 # kill focused window
@@ -179,8 +179,7 @@ bar {
     modifier None
     hidden_state hide
     status_command i3status
-    position top
-    font pango:Iosevka Nerd Font 14
+    font pango:IosevkaTerm Nerd Font 14
 }
 
 bindsym $mod+b bar mode toggle
